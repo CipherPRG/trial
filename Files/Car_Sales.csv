@@ -1,0 +1,17 @@
+Month,Make,Model,Units_Sold,Engine_HP,Sale_Price_USD
+Jan,Dodge,Charger SRT Hellcat,12,797,85000
+Jan,Ford,Mustang Shelby GT500,15,760,80000
+Jan,McLaren,720S,5,710,315000
+Jan,Porsche,911 GT3 RS,8,518,241000
+Feb,Dodge,Charger SRT Hellcat,10,797,85000
+Feb,Ford,Mustang Shelby GT500,18,760,80000
+Feb,McLaren,720S,7,710,315000
+Feb,Lamborghini,Huracan EVO,6,640,245000
+Mar,Dodge,Charger SRT Hellcat,14,797,85000
+Mar,Ford,Mustang Shelby GT500,16,760,80000
+Mar,McLaren,Artura,4,680,237000
+Mar,Ferrari,SF90 Stradale,2,1000,525000
+Apr,Dodge,Charger SRT Hellcat,11,797,85000
+Apr,Ford,Mustang Shelby GT500,20,760,80000
+Apr,Chevrolet,Corvette Z06,18,670,110000
+Apr,Nissan,GT-R Nismo,4,600,221000
